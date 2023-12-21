@@ -1,0 +1,5 @@
+Para llevar a cabo la implementación de nuestros test unitarios, primero definimos **clases de equivalencia** para los tres parámetros de entrada del método: A, B y C, que abarcan los intervalos (-∞,0) y [0, +∞). Una vez establecidas estas clases, seleccionamos diversos valores de prueba para las variables, utilizando en primer lugar **valores límite de variante ligera**, tomando el valor _0_. Posteriormente, incorporamos **valores límite de variante pesada**, que implica elegir los valores inmediatamente superior e inferior de nuestras clases de equivalencia, en este caso, _-1_ y _1_.
+
+Con estos valores seleccionados, aplicamos la **conjetura de errores** para identificar posibles fallos. Elegimos conscientemente valores que consideramos propensos a provocar algún tipo de error, como _500000_, _-500000_, _1.79^308 + 1_ y _-1.79^308 - 1_. Estos dos últimos valores se seleccionaron específicamente debido a que representan los valores máximo y mínimo que un tipo de dato "double" puede almacenar.
+
+Después de realizar los test con estos valores, pudimos comprobar que el programa actuaba tal y como queríamos.
